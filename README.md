@@ -1,11 +1,17 @@
+<div align="center">
+
 # patchrun
+
+**Run any command as a patch before it touches your repo.**
 
 [![CI](https://github.com/alliecatowo/patchrun/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/patchrun/actions/workflows/ci.yml)
 [![Release](https://img.shields.io/github/v/release/alliecatowo/patchrun)](https://github.com/alliecatowo/patchrun/releases)
 [![Homebrew](https://img.shields.io/badge/homebrew-alliecatowo%2Ftap-orange)](https://github.com/alliecatowo/homebrew-tap)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> Run any command as a patch before it touches your repo.
+[Why](#why) · [Install](#install) · [Examples](#examples) · [How it works](#how-it-works) · [Options](#options) · [Exit codes](#exit-codes) · [FAQ](#faq)
+
+</div>
 
 ```bash
 patchrun -- npm install
@@ -17,6 +23,12 @@ patchrun -- python scripts/codemod.py
 resulting patch.
 
 No config. No containers. No agent framework. Just: **command in, patch out.**
+
+<div align="center">
+  <img src="docs/media/demo-poster.webp" alt="patchrun terminal demo preview" width="760" />
+  <br /><br />
+  <img src="docs/media/card.webp" alt="patchrun — command in, patch out" width="760" />
+</div>
 
 ## Why
 
