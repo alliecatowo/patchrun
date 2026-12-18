@@ -1,6 +1,8 @@
 # patchrun
 
 [![CI](https://github.com/alliecatowo/patchrun/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/patchrun/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/alliecatowo/patchrun)](https://github.com/alliecatowo/patchrun/releases)
+[![Homebrew](https://img.shields.io/badge/homebrew-alliecatowo%2Ftap-orange)](https://github.com/alliecatowo/homebrew-tap)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > Run any command as a patch before it touches your repo.
